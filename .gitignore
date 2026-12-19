@@ -1,0 +1,7 @@
+# VS Code
+.vscode/
+*.code-workspace
+
+# Pliki systemowe (opcjonalnie, przydatne w zespole)
+.DS_Store
+Thumbs.db
